@@ -1,0 +1,2 @@
+# Mangahot
+https://Manhgahot.com/
