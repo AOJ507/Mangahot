@@ -1,0 +1,76 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0e1015;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #252a34;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff2e63;
+}
+
+/* Hide scrollbar for reader but allow scroll */
+.reader-scroll {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.reader-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* Glassmorphism utilities */
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Smooth Image Loading */
+img {
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Card Hover Effects */
+.manga-card {
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.manga-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Reader Image Spacing */
+.reader-image {
+    max-width: 800px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Loader */
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #FFF;
+    border-bottom-color: #ff2e63;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
